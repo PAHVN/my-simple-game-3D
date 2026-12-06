@@ -67,7 +67,7 @@ class Game3D : ApplicationAdapter() {
 
         // Cập nhật vị trí người chơi (sẽ nối Joystick sau)
         // Tạm thời cho tự di chuyển qua lại để test
-        playerPos.x += Math.sin(System.currentTimeMillis().toFloat() / 500f) * 0.05f
+	playerPos.x += (Math.sin(System.currentTimeMillis().toDouble() / 500.0) * 0.05).toFloat()
         playerPos.x = Math.max(-9.5f, Math.min(9.5f, playerPos.x))
         
         playerInstance.transform.setToTranslation(playerPos)
