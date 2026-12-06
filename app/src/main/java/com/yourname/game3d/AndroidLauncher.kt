@@ -1,4 +1,4 @@
-package com.yourname.game3d
+package com.yourname.game3d	
 
 import android.os.Bundle
 import com.badlogic.gdx.backends.android.AndroidApplication
@@ -11,7 +11,7 @@ class AndroidLauncher : AndroidApplication() {
         val config = AndroidApplicationConfiguration().apply {
             useAccelerometer = false
             useCompass = false
-            useImmersiveMode = true // Ẩn thanh trạng thái cho toàn màn hình
+            useImmersiveMode = false // Ẩn thanh trạng thái cho toàn màn hình
         }
         
         // Khởi chạy game LibGDX
